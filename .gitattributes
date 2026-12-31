@@ -1,0 +1,5 @@
+*.slx binary
+*.mlx binary
+*.mat binary
+*.md text eol=lf
+*.m text eol=lf
